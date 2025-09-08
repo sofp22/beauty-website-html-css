@@ -1,0 +1,423 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fce4ec;
+    color: #4a2a4a;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    }
+
+    .banner {
+    width: 100%;
+    max-width: 1200px;
+    background: linear-gradient(135deg, #f8bbd0, #f06292);
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 0 0 12px 12px;
+    }
+
+    .banner h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    color: #fff;
+    letter-spacing: 2px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    }
+
+    nav > div {
+    text-align: center;
+    max-width: 300px;
+    }
+
+    nav img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    nav img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    nav p {
+    margin-top: 12px;
+    font-weight: 500;
+    color: #fff;
+    }
+
+    .author {
+    margin-top: 30px;
+    font-size: 0.95em;
+    color: #fff;
+    font-weight: 500;
+    }
+/*products.html*/
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fce4ec;
+      color: #4a2a4a;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Contenedor principal */
+    main {
+      background: #ffffff;
+      max-width: 1200px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    /* Cabecera con gradiente y título */
+    header {
+      background: linear-gradient(135deg, #f8bbd0, #f06292);
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      color: #fff;
+      font-size: 2.8em;
+      letter-spacing: 1px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header h1 img {
+      width: 45px;
+      height: 45px;
+    }
+
+    /* Lista de productos */
+    .product-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .product-item {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 300px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(223, 117, 188, 0.15);
+    }
+
+    .product-item img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .product-item h2 {
+      font-size: 1.5em;
+      color: #ba5ce9;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .product-item p {
+      text-align: center;
+      font-size: 0.95em;
+      color: #5a3d5c;
+      margin-bottom: 20px;
+      line-height: 1.4;
+      min-height: 60px;
+    }
+
+    .product-item button {
+    background-color: #a12dc1;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    width: 100%;
+    margin-bottom: 15px;
+    }
+
+    .product-item button:hover {
+    background-color: #ec407a;
+    }
+
+    .product-item h4 {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #333;
+    }
+
+    /* Pie de página dentro de main */
+    .footer-note {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    padding: 20px;
+    }
+
+    .links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    }
+
+    .links a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #f06292;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #f06292;
+    transition: background 0.3s, color 0.3s;
+    }
+
+    .links a:hover {
+    background: #f06292;
+    color: #fff;
+    }
+
+    .author {
+    text-align: center;
+    padding: 15px 0 30px;
+    color: #5a3d5c;
+    font-weight: 500;
+    }
+/*info.html*/
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fce4ec;
+    color: #4a2a4a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    }
+
+    header {
+    width: 100%;
+    background: linear-gradient(135deg, #f8bbd0, #f06292);
+    padding: 30px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    color: #fff;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    header h1 img {
+    width: 40px;
+    height: 40px;
+    }
+
+    main {
+    max-width: 800px;
+    background: #ffffff;
+    padding: 40px;
+    margin: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    line-height: 1.6;
+    }
+
+    main p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    color: #5a3d5c;
+    text-align: justify;
+    }
+
+    .links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+    }
+
+    .links a {
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #f06292;
+    color: #fff;
+    transition: background 0.3s;
+    }
+
+    .links a:hover {
+    background: #ec407a;
+    }
+
+    .author {
+    text-align: center;
+    font-size: 0.95em;
+    color: #5a3d5c;
+    font-weight: 500;
+    }
+/*formulario.html*/
+
+    body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fce4ec;
+    color: #4a2a4a;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    }
+
+    main {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+
+    header {
+    background: linear-gradient(135deg, #f8bbd0, #f06292);
+    text-align: center;
+    padding: 30px 20px;
+    }
+
+    header h1 {
+    font-size: 2.2em;
+    color: white;
+    font-weight: 600;
+    }
+
+    .form-container {
+    padding: 35px 30px;
+    }
+
+    .form-group {
+    margin-bottom: 20px;
+    }
+
+    .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #5a3d5c;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0b0cb;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+    border-color: #f06292;
+    outline: none;
+    }
+
+    .form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+    }
+
+    .btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #f06292;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    }
+
+    .btn-submit:hover {
+    background-color: #ec407a;
+    }
+
+    .links {
+    text-align: center;
+    padding: 20px 0;
+    background: #faf5f7;
+    }
+
+    .links a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #f06292;
+    padding: 8px 16px;
+    border: 1px solid #f06292;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+    }
+
+    .links a:hover {
+    background-color: #f06292;
+    color: #fff;
+    }
+
+    .author {
+    text-align: center;
+    padding: 15px 0 30px;
+    color: #5a3d5c;
+    font-weight: 500;
+    }
+
